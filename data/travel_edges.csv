@@ -1,0 +1,27 @@
+From,To,Distance_km,Driving_min,MRT_min,Walking_min
+Satay Street @ Lau Pa Sat,Sentosa,4.27,17,39,
+Satay Street @ Lau Pa Sat,Merlion,0.86,7,,15
+Satay Street @ Lau Pa Sat,Spectra,1.02,6,25,
+Satay Street @ Lau Pa Sat,Supertree Grove,1.54,8,29,
+Satay Street @ Lau Pa Sat,Buddha Tooth Relic Temple,0.67,6,,12
+Satay Street @ Lau Pa Sat,Maxwell Food Centre,0.60,2,,10
+
+Merlion,Sentosa,5.11,13,44,
+Spectra,Sentosa,5.25,16,46,
+Supertree Grove,Sentosa,5.60,15,50,
+Buddha Tooth Relic Temple,Sentosa,3.88,13,31,
+Maxwell Food Centre,Sentosa,3.84,14,34,
+
+Merlion,Spectra,0.50,3,,28
+Merlion,Supertree Grove,1.18,10,,34
+Merlion,Buddha Tooth Relic Temple,1.28,11,28,
+Merlion,Maxwell Food Centre,1.30,4,26,
+
+Spectra,Supertree Grove,0.68,6,,21
+Spectra,Buddha Tooth Relic Temple,1.60,7,23,
+Spectra,Maxwell Food Centre,1.57,6,26,
+
+Supertree Grove,Buddha Tooth Relic Temple,2.19,10,26,
+Supertree Grove,Maxwell Food Centre,2.14,9,26,
+
+Buddha Tooth Relic Temple,Maxwell Food Centre,0.14,3,,1
